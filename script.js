@@ -1,8 +1,8 @@
-
 // PRODESK IT — script.js
 
 document.addEventListener("DOMContentLoaded", () => {
   const body = document.body;
+  const root = document.documentElement;
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
   const themeToggle = document.getElementById("themeToggle");
@@ -95,10 +95,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (savedTheme === "light") {
       body.classList.add("light-theme");
+      root.classList.add("light-theme");
     }
 
     const syncThemeControl = () => {
-      const isLight = body.classList.contains("light-theme");
+      const isLight = root.classList.contains("light-theme");
 
       if (themeIcon) {
         themeIcon.textContent = isLight ? "☾" : "☀";
@@ -122,9 +123,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Toggle theme on click
     themeToggle.addEventListener("click", () => {
+      root.classList.toggle("light-theme");
       body.classList.toggle("light-theme");
 
-      const theme = body.classList.contains("light-theme")
+      const theme = root.classList.contains("light-theme")
         ? "light"
         : "dark";
 

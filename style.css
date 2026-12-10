@@ -20,7 +20,7 @@
   --container: 1160px;
 }
 
-body.light-theme {
+html.light-theme {
   --bg: #f6f8fc;
   --bg-soft: #edf1f8;
   --surface: #fff;
@@ -41,7 +41,7 @@ body {
   overflow-x: hidden;
   background: var(--bg);
   color: var(--text);
-  font-family: "DM Sans", sans-serif;
+  font-family: "Segoe UI", Aptos, system-ui, -apple-system, sans-serif;
   line-height: 1.65;
   transition: background .25s ease, color .25s ease;
 }
@@ -57,7 +57,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--focus-color); o
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-body.light-theme .gradient-text {
+html.light-theme .gradient-text {
   background-image: linear-gradient(100deg, #5138a8, #0966aa);
 }
 
@@ -85,7 +85,7 @@ body.light-theme .gradient-text {
   letter-spacing: -.065em;
 }
 .logo span { color: #9b8cff; }
-body.light-theme .logo span { color: #5138a8; }
+html.light-theme .logo span { color: #5138a8; }
 .nav-links { display: flex; align-items: center; gap: 38px; margin-left: auto; }
 .nav-links a, .footer-column a {
   color: var(--muted);
@@ -432,6 +432,12 @@ body.light-theme .logo span { color: #5138a8; }
   font-weight: 700;
 }
 .orbit-center span { color: #9ee9ff; }
+.contact-logo {
+  width: 220px;
+  height: 220px;
+  flex: 0 0 220px;
+  object-fit: contain;
+}
 
 /* Footer */
 .footer { border-top: 1px solid var(--line); background: var(--bg-soft); }
@@ -516,7 +522,7 @@ body.light-theme .header {
   .hero h1 { font-size: clamp(2.9rem, 5.5vw, 4.2rem); }
   .about-grid { gap: 35px; }
   .service-card { padding: 22px; }
-  .contact-box { padding: 48px; }
+  .contact-box { padding: 42px; }
 }
 @media (max-width: 800px) {
   .section-padding { padding: 82px 0; }
@@ -580,6 +586,7 @@ body.light-theme .header {
   .service-card { min-height: 320px; }
   .contact-box { padding: 34px 25px; }
   .contact-decoration { display: none; }
+  .contact-logo { display: none; }
   .footer-main { grid-template-columns: 1fr 1fr; gap: 35px 20px; padding: 48px 0 38px; }
   .footer-brand { grid-column: 1 / -1; }
   .footer-bottom { align-items: flex-start; flex-direction: column; justify-content: center; padding: 18px 0; }
