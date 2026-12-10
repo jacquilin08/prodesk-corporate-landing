@@ -501,7 +501,7 @@ html.light-theme .logo span { color: #5138a8; }
   backdrop-filter: blur(18px) saturate(150%);
   border-bottom: 1px solid rgba(255,255,255,.12);
 }
-body.light-theme .header {
+html.light-theme .header {
   background: rgba(246,248,252,.76);
   border-bottom-color: rgba(20,30,50,.12);
 }
